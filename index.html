@@ -1,0 +1,606 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>VC++ UDF Studio</title>
+<meta name="viewport" content="width=device-width,initial-scale=1.0" />
+<style type="text/css">
+<!--
+body {
+	font: 100%/1.4 Verdana, Arial, Helvetica, sans-serif;
+	background-color: #FFFFFF;
+	margin: 0;
+	padding: 0;
+	color: #000;
+}
+
+
+ul, ol, dl { 
+	padding: 0;
+	margin: 0;
+}
+h1, h2, h3, h4, h5, h6, p {
+	margin-top: 0;	 
+	padding-right: 15px;
+	padding-left: 15px; 
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+}
+a img { 
+	border: none;
+}
+
+
+a:link {
+	color: #0000FF;
+	text-decoration: underline; 
+}
+a:visited {
+	color: #4E5869;
+	text-decoration: underline;
+}
+a:hover, a:active, a:focus { 
+	text-decoration: none;
+}
+
+
+.container {
+	width: 100%;
+	max-width: 100%;
+	min-width: 780px;
+	background-color: #FEDC76;
+	margin: 0 auto; 
+}
+
+
+.header {
+	background-color: #FFFFFF;
+}
+
+
+.sidebar1 {
+	float: left;
+	width: 15%;
+	background-color: #FEDC76;
+	padding-bottom: 10px;
+}
+.content {
+	padding: 10px 0;
+	width: 85%;
+	float: left;
+}
+
+
+.content ul, .content ol { 
+	padding: 0 15px 15px 40px; 
+}
+
+
+ul.nav {
+	list-style: none; 
+	border-top: 1px solid #666; 
+	margin-bottom: 15px; 
+}
+ul.nav li {
+	border-bottom: 1px solid #666; 
+}
+ul.nav a, ul.nav a:visited { 
+	padding: 5px 5px 5px 15px;
+	display: block; 
+	text-decoration: none;
+	background-color: #FEDC76;
+	color: #000;
+}
+ul.nav a:hover, ul.nav a:active, ul.nav a:focus { 
+	background-color: #FEBF00;
+	color: #000;
+}
+
+
+.footer {
+	padding: 10px 0;
+	background-color: #FEDC76;
+	position: relative;
+	clear: both; 
+}
+
+
+.fltrt {  
+	float: right;
+	margin-left: 8px;
+}
+.fltlft { 
+	float: left;
+	margin-right: 8px;
+}
+.clearfloat { 
+	clear:both;
+	height:0;
+	font-size: 1px;
+	line-height: 0px;
+}
+.STYLE1 {font-family: Verdana, Arial, Helvetica, sans-serif}
+.STYLE2 {	font-size: 100%;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.STYLE4 {
+	font-family: Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	font-size: large;
+}
+.STYLE5 {font-size: large; font-family: Arial, Helvetica, sans-serif;}
+-->
+</style><!--[if lte IE 7]>
+<style>
+.content { margin-right: -1px; } 
+ul.nav a { zoom: 1; }  
+</style>
+<![endif]--></head>
+
+<body>
+
+<div class="container">
+  <div class="header"><!-- end .header --><img src="images/logo.png" width="100%" height="98" /></div>
+  <div class="sidebar1">
+    <ul class="nav">
+      <li>
+        <div align="center"><a href="index.html">Homepage</a></div>
+      </li>
+      <li>
+        <div align="center"><a href="screenshots_en.html">Screenshots</a></div>
+      </li>
+      <li>
+        <div align="center"><a href="download_en.html">Downloads</a></div>
+      </li>
+      <li>
+        <div align="center"><a href="documents_en.html">Documents</a></div>
+      </li>
+    </ul>
+    <p><img src="images/SuperUdf_small.png" width="165" height="41" /></p>
+  <!-- end .sidebar1 --></div>
+  <div class="content">
+    <h1 class="STYLE2"><span class="STYLE4">If you can't visit bitbucket in China, you can visit temporary mirror site （<a href="https://vcUdfStudio.github.io">https://vcUdfStudio.github.io）</a></span>。</h1>
+    <h1>What's it?</h1>
+    <h4>Language <a href="index_cn.html"><img src="images/China-flag-small.jpg" title="Chinese" width="48" height="34" /></a> <a href="index.html"><img src="images/English-flag-small.jpg" title="English" width="48" height="34" /></a></h4>
+    <p> VC++ UDF Studio is a professional tool  that takes advantage of Visual Studio IDE, C++ compiler, and debugger to edit, compile, load, unload and debug FLUENT UDF source in a simple way (all-in-one). It controls FLUENT, Visual Studio in the form of add-on menu/toolbar and makes them cooperate like a unified software. Furthermore, C++ language and Win32 API/MFC functions can be identified in this tool, which greatly enhances the capability of UDF. For example, you can call 3rd-party C/C++ library, enable Fortran suport by calling Fortran static library or couple Fluent with matlab  by calling Windows socket using this tool (<a href="https://www.cnblogs.com/liusuanyatong/p/12081218.html">blog demo</a>)</p>
+    <p>From now on, debugging UDF code will be just as easy as common C/C++ in Visual Studio. <strong>Source code can be traced line by line and intermmediate variable values can be inspected where mouse hovered</strong>. Just try it!</p>
+    <p><a href="screenshots_en.html">Screenshots</a></p>
+    <p><a href="download_en.html">Downloads</a></p>
+    <h1>Supported Platforms<span class="header"><a href="#"></a></span></h1>
+    <p><strong>Windows: </strong>WinXP ~ Win11 (32bit &amp; 64bit) Professional or Enterprise</p>
+    <p><strong>Visual Studio:</strong> VS2010 ~ VS2019 Community, Professional or Ultimate (Chinese or English version)</p>
+    <p><strong>Fluent:</strong> 6.3 ~ 2024R2</p>
+    <p><strong>Intel Visual Fortran</strong>: 2011 ~ 2018 (12.0~18.0)</p>
+    <p><strong>Matlab</strong>: 2014a ~ 2021b</p>
+    <h1>Features<span class="header"><a href="#"></a></span></h1>
+    <table width="97%" border="1" align="center" cellpadding="0" cellspacing="0">
+      <tr>
+        <td width="318" rowspan="2"><p align="center">Capabilities</p></td>
+        <td colspan="2"><p align="center">Academic version</p></td>
+        <td colspan="2"><p align="center">Enterprise version</p></td>
+      </tr>
+      <tr>
+        <td width="236"><div align="center">Trial</div></td>
+        <td><p align="center">Registered</p></td>
+        <td><p align="center">Trial</p></td>
+        <td><p align="center">Registered</p></td>
+      </tr>
+      <tr>
+        <td width="318"><p align="center">Compile    and debug<br />
+          (serial,    single precision)</p></td>
+        <td width="236"><div align="center"> <img src="images/right.png" alt="" width="27" height="27" />max. 1 macros,<br />
+        No serial trial for Fluent2022R2 or higer</div></td>
+        <td width="125"><p align="center"><img src="images/right.png" alt="" width="27" height="27" />unlimited macros</p></td>
+        <td width="224"><div align="center"> <img src="images/right.png" alt="" width="27" height="27" />max. 1 macros,<br />
+        No serial trial for Fluent2022R2 or higher</div></td>
+        <td width="122"><p align="center"><img src="images/right.png" alt="" width="27" height="27" />unlimited macros</p></td>
+      </tr>
+      <tr>
+        <td width="318"><p align="center">Compile and debug<br />
+          (serial, double    precision)</p></td>
+        <td><div align="center"><img src="images/error.png" alt="" width="27" height="27" /></div></td>
+        <td><p align="center"><img src="images/right.png" alt="" width="27" height="27" /></p></td>
+        <td><div align="center"><img src="images/error.png" alt="" width="27" height="27" /></div></td>
+        <td><p align="center"><img src="images/right.png" alt="" width="27" height="27" /></p></td>
+      </tr>
+      <tr>
+        <td width="318"><p align="center">Compile and debug<br />
+          (parallel, single/double    precision)</p></td>
+        <td><div align="center"> <img src="images/error.png" alt="" width="27" height="27" /><br />
+        1-core parallel trial for   Fluent2022R2 or higher</div></td>
+        <td><p align="center"><img src="images/right.png" alt="" width="27" height="27" /></p></td>
+        <td><div align="center"> <img src="images/error.png" alt="" width="27" height="27" /><br />
+        1-core parallel trial for   Fluent2022R2 or higher</div></td>
+        <td><p align="center"><img src="images/right.png" alt="" width="27" height="27" /></p></td>
+      </tr>
+      <tr>
+        <td width="318"><p align="center">Call C++/Win32    API/MFC functions</p></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" /></div></td>
+      </tr>
+      <tr>
+        <td width="318"><p align="center">Get zone ID from    name by UDF</p></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" /></div></td>
+      </tr>
+      <tr>
+        <td><div align="center">Interrupt iteration by UDF</div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" /></div></td>
+      </tr>
+      <tr>
+        <td width="318"><p align="center">Call 3rd-party    library</p></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" /></div></td>
+      </tr>
+      <tr>
+        <td width="318"><p align="center">Set 3rd-party    library folders</p></td>
+        <td><div align="center"><img src="images/error.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/error.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />max. 1 folder</div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />unlimited</div></td>
+      </tr>
+      <tr>
+        <td width="318"><p align="center">Add user menu in    Fluent</p></td>
+        <td><div align="center"><img src="images/error.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/error.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />max. 2 submenus</div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />unlimited</div></td>
+      </tr>
+      <tr>
+        <td width="318"><p align="center">Drive Fluent to    iterate by UDF</p></td>
+        <td><div align="center"><img src="images/error.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/error.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />max. 1 steady iteration</div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />unlimited</div></td>
+      </tr>
+      <tr>
+        <td width="318"><p align="center">Call Scheme/TUI in    UDF</p></td>
+        <td><div align="center"><img src="images/error.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/error.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/error.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" /></div></td>
+      </tr>
+      <tr>
+        <td><div align="center">Call CoolProp</div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />max. 1 function</div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />unlimited</div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />max. 1 function</div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />unlimited</div></td>
+      </tr>
+      <tr>
+        <td><div align="center">Call Intel Fortran Procedures</div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />max. 1 procedure</div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />unlimited</div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />max. 1 procedure</div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />unlimited</div></td>
+      </tr>
+      <tr>
+        <td><div align="center">Call Matlab Functions</div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />max. 1 function, matrix argument forbidden</div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />unlimited</div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />max. 1 function, matrix argument forbidden</div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />unlimited</div></td>
+      </tr>
+      <tr>
+        <td width="318"><p align="center">Couple iteration    with Matlab</p></td>
+        <td><div align="center"><img src="images/error.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/error.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center">In  develop.</div></td>
+        <td><div align="center">In  develop.</div></td>
+      </tr>
+    </table>
+    <p>&nbsp;</p>
+    <h1>Development Milestone:<span class="header"><a href="#"></a></span></h1>
+    <p>Aug-2024: Add &quot;Hook Assistant&quot; capability.</p>
+    <p>Dec-2022: Begin to support dynamic link mode to call Matlab functions.</p>
+    <p>Oct-2022: Begin to support Visual Studio 2015~2019.</p>
+    <p>Jul-2022: Temporary mirror homepage was created (<a href="https://vcUdfStudio.bitbucket.io">https://vcUdfStudio.github.io</a>) in case that bitbucket website can't be visited from China. Stable official homepage is in construction.</p>
+    <p>Feb-2021: This tool was developed as two versions: Academic and Enterprise versions. The later has more enhanced functions.</p>
+    <p>May-2020: VIP Tencent QQ group created for academic version (only for registered users of academic version).</p>
+    <p>Nov-2018: Tencent QQ group created (group number: 817525240).</p>
+    <p>Jun-2018: VC++ Udf Studio homepage created (<a href="https://vcUdfStudio.bitbucket.io">https://vcUdfStudio.bitbucket.io</a>).</p>
+    <h1>History<span class="header"><a href="#"></a></span></h1>
+    <p>Aug-2024: version 2024R2</p>
+    <blockquote>
+      <ul>
+        <li>Support Fluent6.3 ~ Fluent 2024R2.</li>
+        <li>Add &quot;Hook Assistant&quot; capability to prompt users how to hook their DEFINE_XXX macros.</li>
+        <li>Fixed the bug that DEFINE_XXX macro cannot be identified if the whole macro implementation body is on the same line.</li>
+        <li>Add &quot;try starting with administrator rights&quot; prompt if Workbench or Fluent start fails.</li>
+        <li>If VS2019 is installed without other VS versions and statically linked with Matlab, then &quot;Selected C compiler is incompatible with C99 (ISO) language standard&quot; warning may occur. Now, solution prompt can be given to users.</li>
+      </ul>
+    </blockquote>
+    <p>Feb-2024: version 2024R1</p>
+    <blockquote>
+      <ul>
+        <li>Support Fluent6.3 ~ Fluent 2024R1.</li>
+        <li>Fixed the bug that &quot;Error in moving MatlabLibrary.dll to libudf directory&quot; warning occurs when users compile the UDF source first time under dynamic link to Matlab mode.</li>
+        <li>Fixed the bug that Intellisense errors also reported in the &quot;Error list&quot; window.</li>
+      </ul>
+    </blockquote>
+    <p>Dec-2023: version 2023R2 SP3</p>
+    <blockquote>
+      <ul>
+        <li>Fixed the bug that VC++UdfStudio add-on menu disappear in parallel version.</li>
+      </ul>
+    </blockquote>
+    <p>Dec-2023: version 2023R2 SP2</p>
+    <blockquote>
+      <ul>
+        <li>Fixed the bug that Intellisense cannot find header files, such as &quot;udf.h&quot; and &quot;Go to Definition&quot; also failed.</li>
+        <li>In &quot;Dynamic link&quot; mode of calling Matlab functions, the dependency of MatlabLibrary.dll on VcRuntime.dll or MSVCR.dll are removed.</li>
+        <li>Fixed the bug that in &quot;Dynamic link&quot; mode of calling Matlab functions, once the MatlabLibraryInitialize function is executed, &quot;Error code: 126&quot; will occur when loading the UDF library again after unloading the UDF library.</li>
+      </ul>
+    </blockquote>
+    <p>Dec-2023: version 2023R2 SP1</p>
+    <blockquote>
+      <ul>
+        <li>Add &quot;Dynamic link&quot; mode to call Matlab functions.</li>
+        <li>Fixed the bug that &quot;Convert .m files to C/C++&quot; button always be enabled in Visual Studio.</li>
+        <li>If some Matlab functions are not supported by &quot;Static link&quot; mode, then warning will show to suggest users to use &quot;Dynamic link&quot;.</li>
+      </ul>
+    </blockquote>
+    <p>Oct-2023: version 2023R2</p>
+    <blockquote>
+      <ul>
+        <li>Support Fluent6.3 ~ Fluent 2023R2.</li>
+        <li>Fixed the bug that &quot;Your Fluent case directory is too long!&quot; warning occurs when parallel cores exceeds 50.</li>
+        <li>CoolProp library is upgraded from 6.4.1 to 6.4.3.</li>
+      </ul>
+    </blockquote>
+    <p>Apr-2023: version 2023R1 SP1</p>
+    <blockquote>
+      <ul>
+        <li>Fixed the bug that academic version toolbar icons in VS2012~2019 are not correct.</li>
+      </ul>
+    </blockquote>
+    <p>Mar-2023: version 2023R1</p>
+    <blockquote>
+      <ul>
+        <li>Support Fluent6.3 ~ Fluent 2023R1.</li>
+        <li>If the user has installed python component, the bug  &quot;Failed to attach debugger: Cannot open process for debugging&quot; will appear if the user start debugging. Now it is fixed.</li>
+        <li>Fixed the bug that compilation will be forced to cancel if some non-UDF-project files are opened in VS editor.</li>
+        <li>Improved the searching accuracy for Visual Studio 2017~2019 installation.<br />
+        </li>
+      </ul>
+    </blockquote>
+    <p>Nov-2022: version 2022R2 SP1</p>
+    <blockquote>
+      <ul>
+        <li>Detect whether MFC component has been installed. If not, then shows error to avoid creating UDF source file failure in Visual Studio.</li>
+        <li>Matlab converted to .c file so as to avoid the error like &quot;The specified code generation target is configured to generate C++, but the C-only compiler, LCC, is the default compiler... &quot; when Matlab required C++ compiler is not installed.</li>
+        <li>Show warnings after C/C++ conversion fails if multiple Matlab versions installed.<br />
+        </li>
+      </ul>
+    </blockquote>
+    <p>Oct-2022: version 2022R2</p>
+    <blockquote>
+      <ul>
+        <li>Support Fluent6.3 ~ Fluent 2022R2.</li>
+        <li>Fixed the bug that &quot;udf_source.cpp&quot; content can't be auto opened if VS restarts after Solution Explorer is deactivated.</li>
+        <li>Fixed the bug that Matlab can't be identified for some higher version or user defined installation folder.</li>
+        <li>Add the homepage mirror https://vcudfstudio.github.io and update check using this mirror.</li>
+        <li>Can remember input parameter types even if &quot;Convert .m files to Cpp&quot; Dialog is closed.</li>
+        <li>Convert dynamic matrix type using C method (i.e., dynamic matrix represented by matrix name and matrix size) so as to avoid using Matlab defined types, like &quot;emxArray&quot; or &quot;coder::array&quot;, which may confuse users.</li>
+        <li>Fixed the bug that workbench will start event if users click &quot;Cancel&quot; in the &quot;True serial warning&quot; dialog.</li>
+      </ul>
+    </blockquote>
+    <p>Jul-2022: version 2022R1 SP5</p>
+    <blockquote>
+      <ul>
+        <li>Fixed the bug that VS may crash when editing non-C++ project and clicking files in Solution Explorer if VS does not start from FLUENT.</li>
+        <li>When saving a case in high Fluent Serial version (&gt;=2020R1), issues like &quot;Hdfio library can be only loaded in parallel&quot; or &quot;%prf-set-var: invalid fixnum&quot; will occur. Now it is fixed.</li>
+      </ul>
+      </blockquote>
+    <p>May-2022: version 2022R1 SP4</p>
+    <blockquote>
+      <ul>
+        <li>Optional CoolProp property library was added.</li>
+        <li>Auto check update and remind users (Users can disable the reminder).</li>
+        <li>Could start from Workbench now.</li>
+        <li>In parallel debugging, the user can select which of the host/node processes to debug. Other processes will be ignored even if breakpoints were set.</li>
+        <li>Enhanced source code identification capability. For example, when the right quotation symbol of #include declaration is lost,  &quot;UDF code requires at least one DEFINE_XXX macro be added&quot; error will show in previous version. Now it is fixed.</li>
+        <li>If &quot;calling Matlab&quot; is checked and compilation is started before .m file conversion to C++ files, error will show.</li>
+        <li>If Visual Assistant is not installed, then a tips will pop up to suggest users to install it (Users can disable the tips).</li>
+        <li>Put the SuperUdfExtension.lib into project file and as a result #pragma comment(lib, &quot;SuperUdfExtension.lib&quot;) is no longer needed in the source code.</li>
+      </ul>
+    </blockquote>
+    <p>Apr-2022: version 2022R1 SP3</p>
+    <blockquote>
+      <ul>
+        <li>Added the &quot;//#pragma comment(lib, &quot;SuperUdfExtension.lib&quot;)&quot; line in demo udf_source.cpp, which is lost in the old verison.</li>
+        <li>SuperUdf_Interrupt function is added into the SuperUdf extension library to interrupt iteration.</li>
+        <li>Fixed the bug that input file 'preprocessing.lib' cannot be opened when there is no DEFINE_XXX macros. </li>
+        <li>Fixed the bug that input file 'preprocessing.lib' cannot be opened or Visual Studio toolbar is always disabled when the case directory contains  '=,&amp;; symbols.</li>
+        <li>Auto detect whether matlab coder is installed when the user checks the &quot;Call matlab&quot; option. </li>
+        <li>Case directory will be stored as the starting directory if the case UDF source has been edited with this tool.</li>
+      </ul>
+      </blockquote>
+    <p>Apr-2022: version 2022R1 SP2</p>
+    <blockquote>
+      <ul>
+        <li>Fixed the bug that &quot;Get_Report_Definition_Values&quot; function cannot be identified.</li>
+        <li>Fixed the bug that input file 'preprocessing.lib' cannot be opened when DEFINE_XXX macro name is same as those in C++ std namespace, such as &quot;add_const&quot;, &quot;advance&quot;, &quot;equal&quot;, &quot;begin&quot; or &quot;end&quot;.</li>
+        <li>Fixed the bug that even once is forbidden when driving Fluent to iterate in enterprise trial verison.</li>
+      </ul>
+    </blockquote>
+    <p>Mar-2022: version 2022R1 SP1</p>
+    <blockquote>
+      <ul>
+        <li>Fixed the bug that Visual Studio crashes due to huge size of &quot;udf_source.cpp&quot; file in some cases.</li>
+      </ul>
+    </blockquote>
+    <p>Jan-2022: version 2022R1</p>
+    <blockquote>
+      <ul>
+        <li>Support Fluent6.3 ~ Fluent 2022R1.</li>
+        <li>Fixed the bug that Matlab-related commands can't be removed from Visual Studio after uninstallation.</li>
+        <li>Fixed the prompt information error in the trial version of &quot;Setting Matrix&quot; dialog.<br />
+        </li>
+      </ul>
+    </blockquote>
+    <p>Dec-2021: version 2021R2</p>
+    <blockquote>
+      <ul>
+        <li>Support Fluent6.3 ~ Fluent 2021R2.</li>
+        <li>Add &quot;Call Intel Fortran Procedures&quot; and &quot;Call Matlab Functions&quot; capabilities (optional to purchase).</li>
+      </ul>
+    </blockquote>
+    <p>Nov-2021: version 2021R1 SP4</p>
+    <blockquote>
+      <ul>
+        <li>Single core parallel was allowed in registered version to facilitate parallel debugging.</li>
+      </ul>
+    </blockquote>
+    <p>Aug-2021: version 2021R1 SP3</p>
+    <blockquote>
+      <ul>
+        <li>Fixed the bug that Fluent freezes when starting Fluent2021R1 serial version.</li>
+        <li>Fixed the bug that compilation can't pass if udf_source.cpp file is closed in VS editor.</li>
+        <li>&quot;Open UDF source folder&quot; and &quot;Read tutorial&quot; button command are now enabled in debug mode.</li>
+      </ul>
+    </blockquote>
+    <p>May-2021: version 2021R1 SP2</p>
+    <blockquote>
+      <ul>
+        <li>Fixed the bug that &quot;LNK2019：unresolved external symbol&quot; error reported when DEFINE_TRANSIENT_PROFILE macro used in Fluent18.0-19.4.</li>
+      </ul>
+    </blockquote>
+    <p>Mar-2021: version 2021R1 SP1</p>
+    <blockquote>
+      <ul>
+        <li>Fixed the bug that Visual Studio reports &quot;OnBuildBegin confliction&quot; and &quot;can't open preprocessing.lib file&quot;.</li>
+        <li>Fixed the bug that  &quot;browse folder&quot; button doesn't work properly in WinXP.</li>
+        <li>Allow UDF programming to drive Fluent to iterate once in trial version (enterprise version only).</li>
+        <li>Fixed the bug that Chinese folder name can't be stored in the 3rd-party header and library directories setup dialog (enterprise version only).</li>
+      </ul>
+    </blockquote>
+    <p>Feb-2021: version 2021R1</p>
+    <blockquote>
+      <ul>
+        <li>Support Fluent6.3 ~ Fluent 2021R1.</li>
+        <li>Added &quot;double precision&quot; checkbox to replace 2ddp, 3ddp</li>
+        <li>Added SuperUdfExtension extension library (get zone ID from name, drive Fluent to iterate by UDF, perform Fluent TUI/sheme command by UDF, insert user menu in Fluent, etc.. Some of these functions are only provided in enterprise version)</li>
+        <li>Enabled to set 3rd-party header and lib file directories (enterprise version only)</li>
+        <li>Fixed the bug that Intellisense report “ud_io1.h” cannot be found.</li>
+        <li>Fixed the bug that register  information cannot be deleted when uninstalling on 32bit windows.</li>
+        <li>Detect whether the UDF library is occupied by other processes. If yes, the program can kill these processes before compiling.</li>
+        <li>In old parallel version, only host UDF library was detected whether it has been loaded in Fluent. Now host and node library are both detected. If either one has been loaded, the compilation will stopped.</li>
+      </ul>
+    </blockquote>
+    <p>Aug-2020: version 2020R2</p>
+    <blockquote>
+      <ul>
+        <li>Support Fluent6.3 ~ Fluent 2020R2.</li>
+        <li>Fixed the bug that memory occupied by VC++UdfStudio  is not freed when the user unloads &quot;VC++UdfStudio&quot; menu from Fluent manually for Fluent17.0 and higher version.</li>
+        <li>Fixed the bug that HardWare ID section may be empty in the user information file &quot;user.ini&quot;.</li>
+        <li>Not show the C4190 warning any more (like 'XXX' has C-linkage specified, but returns UDT 'XXX' which is incompatible with C) because of including &quot;sg.h&quot; or &quot;geom_info.h&quot; header.</li>
+      </ul>
+    </blockquote>
+    <p>Jul-2020: version 2020R1 SP1</p>
+    <blockquote>
+      <ul>
+        <li>Add menu separator for different button groups.</li>
+        <li>Fixed the messy code bug when using non-Chinese language in non-Unicode program setting.</li>
+        <li>Fixed the bug that VS report &quot;can't find add-in&quot; error after uninstalling this program (clean up residues during uninstalling).</li>
+        <li>Auto select interface language according to Windows language at the first start.</li>
+        <li>Fixed the bug that sometimes hardware information is not coresponding to Windows system root.</li>
+        <li>Fixed the bug that sometimes Fluent file operation functions (e.g. fluent_fopen, fluent_fprintf) can't be called if DEFINE_RW_FILE macro exists in the udf source.</li>
+        <li>Fixed the messy code bug when loaded in Fluent for the demo source code.</li>
+      </ul>
+      </blockquote>
+    <p>Feb-2020: version 2020R1, English-Chinese dual language edition</p>
+    <blockquote>
+      <ul>
+        <li>Support both English and Chinese interface languages.</li>
+        <li>Beautify dialog font.</li>
+      </ul>
+    </blockquote>
+    <p>Feb-2020: version 2020R1</p>
+    <blockquote>
+      <ul>
+        <li>Support Fluent6.3 ~ Fluent 2020R1.</li>
+        <li>&quot;udf_source.cpp&quot; will be opened directly when it exists. No longer ask users to overwrite or not. If it doesn't exist, a demo UDF source file will be created.</li>
+        <li>Fixed the bug that VS will freeze when Fluent closes on Win10 (Now if Fluent closes, VS will be closed directly without any prompt).</li>
+        <li>When reading a new case with Fluent window maximized, VS saving file dialog will be overlayed by Fluent window, which may lead users to misunderstand that VS is freezing. Now this bug is fixed, the saving dialog in VS will be shown at the foreground.</li>
+        <li>Fixed the bug &quot;If VS has modal dialog such as 'option' dialog in open on Win10, VS will freeze when closing Fluent or reading/writing case or unloading VC++ UDF Studio addon menu&quot;.</li>
+        <li>Fix the bug &quot;Can't find function pointer in Fluent libudf library due to using UDF_EXPORT keyword&quot;. For example, if using UDF_EXPORT in Real Gas Model source code, &quot;couldn't get real_gas_fcns&quot; will be reported when hooking Real Gas Model macros.</li>
+        <li>Added the &quot;WIN64&quot; definition in Fluent18.0 and higher versions, and resultant  bugs.</li>
+        <li>Fixed the bug &quot;version.h header file not included in udf.h&quot;. This bug will prevent the UDF source to call important functions, such as Inquire_Fluent_Build_Time, Inquire_Release.</li>
+        <li>Fixed the bug that Fluent flash-offs without any prompt due to license absense.</li>
+        <li>Fixed the bug that Fluent add-on menu can't show occasionally.</li>
+        <li>Enhanced the capability that new reading/saving/importing case (*.cas, *.cas.gz, *.cas.h5) can be auto detected. If the new case directory is different from that in VS, VS will be closed automatically.</li>
+        <li>Fluent working directory is always synchronized with the new open/saving/importing case directory.</li>
+        <li>Fix the bug that Visual Studio can't be auto closed when Fluent window closes in Fluent version 12.1~14.5.</li>
+      </ul>
+      </blockquote>
+    <p>Nov-2019: version 2019R3</p>
+    <blockquote>
+      <ul>
+        
+        <li>Support Fluent6.3 ~ Fluent 2019R3.</li>
+        <li>Fixed the bug that UDF library can't be loaded/unloaded when some editboxs (such as gravity setup editbox) are open before starting Visual Studio in Fluent 12.0~16.2.</li>
+        <li>Fixed the bug that &quot;node&quot; library compilation fails in parallel version if the Fluent case folder contains &quot;=&quot; symbol.</li>
+        <li>Version code 19.3, 19.4, 19.5 are replaced by 2019R1, 2019R2, 2019R3 in &quot;launcher&quot; combobox.</li>
+        <li>Fixed the bug that “Please read case first” still occurs when starting Visual Studio after importing non-Fluent mesh formats.</li>
+        <li>The udf &quot;source&quot; folder and UDF library &quot;libudf&quot; directory can't be auto updated if the current Fluent case is saved in other directory. But this is only available in Fluent v<span class="STYLE1">ersion later than 19</span>.0. For verison&lt;19.0, it is a known bug (So please do not save the case to other directory anymore after the Fluent case is read if your Fluent verison is below 19.0).</li>
+        </ul>
+    </blockquote>
+    <p>Sep-2019: version 2019R2 Service Pace 1</p>
+    <blockquote>
+      <ul>
+        <li>Fixed the bug that Intellisense reports unable to find &quot;ud_io1.h&quot; when start debugging.</li>
+        <li>Fixed the bug that Visual Studio instance can't be closed when Fluent closes or VC++ Udf Studio menu is unloaded in debugging mode (In previous version, Visual Studio may freeze or lead to illegal operation).</li>
+        <li>Users needn't put #include &quot;udf.h&quot; in extern &quot;C&quot; and #include &quot;stdafx.h&quot;  at the beginning of UDF source file. That means the UDF source file syntax is exactly same as that of a traditional UDF.</li>
+        <li>Fixed the bug that some users can't load VC++ Udf Studio menu in VS2012/2013.</li>
+        <li>Fixed the bug that version auto turns back to 2d when ajusting processes in parallel version.</li>
+        <li>Fixed the bug that error occurs if a case is in drive root directory.</li>
+        <li>Enhanced the searching capability for VS and Fluent installation directories.</li>
+        <li>Syncronized working directory with that of the opening case all the time to facilitate opening and saving files.</li>
+        <li>If the user chooses to overwrite the source file, a backup file will be generated to allow recovery in future. </li>
+        <li>Debugging will be forbidden if the user starts debugging in Release mode or in debugging mode without pdb file.</li>
+        <li>Remove the warning        &quot;MBCS support in MFC is deprecated&quot; and &quot;function or variable may be unsafe&quot; (e.g. sprintf)  in VS2013.</li>
+        <li>Disable some unnecessary menu items and buttons in VS to avoid misoperation. </li>
+      </ul>
+    </blockquote>
+    <p>Jun-2019: version 2019R2</p>
+    <blockquote>
+      <ul>
+        <li>Support Fluent6.3 ~ Fluent 2019R2.</li>
+        <li>Remove the bug that &quot;Error: sopenoutputfile: unable to open file for output&quot; warning is shown in red words when FLUENT starts.</li>
+      </ul>
+    </blockquote>
+    <p>May-2019: version 19.2</p>
+    <blockquote>
+      <ul>
+        <li>Support Fluent6.3 ~ Fluent 19.2.</li>
+        <li>User hardware information is stored in a file instead of  the clipboard so as to avoid returned register code error because  space may be inserted  when pasting hardware information in some email systems.</li>
+      </ul>
+    </blockquote>
+    <p>Sep-2018: version 18.2 Service Pace 1</p>
+    <blockquote>
+      <ul>
+        <li>Fixed the bug that shows &quot;Some Error occurs. Restart may work!&quot; error message in 64 bit Win10.</li>
+        <li>Not depending on “FLUENT_INC” environment variable any longer. When multiple FLUENT versions installed, users can specify the version to be run in launcher. And selected versions will be recorded for next time.</li>
+      </ul>
+    </blockquote>
+<p>Jun-2018: version 18.2</p>
+    <p>March-2018: version 1.0 SP2 (only in China)</p>
+    <p>February-2018: version 1.0 SP1 (only in China)</p>
+    <p>November-2017: version 1.0 beta (only in China)</p>
+  </div>
+  <div class="footer">
+    <p>SuperUDF Software, 2024. Contact <a href="mailto:vcUdfStudio@outlook.com">vcUdfStudio@outlook.com</a> (International) or <a href="mailto:vcUdfStudio@sohu.com">vcUdfStudio@sohu.com</a> (China) for feedback or register. Technical support in Tecent QQ group: 817525240.</p>
+    <p align="right"><img src="images/SuperUdf.png" width="393" height="90" /></p>
+  <!-- end .footer --></div>
+<!-- end .container --></div>
+</body>
+</html>

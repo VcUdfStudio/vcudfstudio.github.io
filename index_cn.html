@@ -1,0 +1,608 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>VC++ UDF Studio</title>
+<meta name="viewport" content="width=device-width,initial-scale=1.0" />
+<style type="text/css">
+<!--
+body {
+	font: 100%/1.4 Verdana, Arial, Helvetica, sans-serif;
+	background-color: #FFFFFF;
+	margin: 0;
+	padding: 0;
+	color: #000;
+}
+
+
+ul, ol, dl { 
+	padding: 0;
+	margin: 0;
+}
+h1, h2, h3, h4, h5, h6, p {
+	margin-top: 0;	 
+	padding-right: 15px;
+	padding-left: 15px; 
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+}
+a img { 
+	border: none;
+}
+
+
+a:link {
+	color: #0000FF;
+	text-decoration: underline; 
+}
+a:visited {
+	color: #4E5869;
+	text-decoration: underline;
+}
+a:hover, a:active, a:focus { 
+	text-decoration: none;
+}
+
+
+.container {
+	width: 100%;
+	max-width: 100%;
+	min-width: 780px;
+	background-color: #FEDC76;
+	margin: 0 auto; 
+}
+
+
+.header {
+	background-color: #FFFFFF;
+}
+
+
+.sidebar1 {
+	float: left;
+	width: 15%;
+	background-color: #FEDC76;
+	padding-bottom: 10px;
+}
+.content {
+	padding: 10px 0;
+	width: 85%;
+	float: left;
+}
+
+
+.content ul, .content ol { 
+	padding: 0 15px 15px 40px; 
+}
+
+
+ul.nav {
+	list-style: none; 
+	border-top: 1px solid #666; 
+	margin-bottom: 15px; 
+}
+ul.nav li {
+	border-bottom: 1px solid #666; 
+}
+ul.nav a, ul.nav a:visited { 
+	padding: 5px 5px 5px 15px;
+	display: block; 
+	text-decoration: none;
+	background-color: #FEDC76;
+	color: #000;
+}
+ul.nav a:hover, ul.nav a:active, ul.nav a:focus { 
+	background-color: #FEBF00;
+	color: #000;
+}
+
+
+.footer {
+	padding: 10px 0;
+	background-color: #FEDC76;
+	position: relative;
+	clear: both; 
+}
+
+
+.fltrt {  
+	float: right;
+	margin-left: 8px;
+}
+.fltlft { 
+	float: left;
+	margin-right: 8px;
+}
+.clearfloat { 
+	clear:both;
+	height:0;
+	font-size: 1px;
+	line-height: 0px;
+}
+.STYLE1 {
+	font-size: large;
+	font-family: Arial, Helvetica, sans-serif;
+	font-weight: bold;
+}
+-->
+</style><!--[if lte IE 7]>
+<style>
+.content { margin-right: -1px; } 
+ul.nav a { zoom: 1; }  
+</style>
+<![endif]--></head>
+
+<body>
+
+<div class="container">
+  <div class="header"><!-- end .header --><img src="images/logo.png" width="100%" height="98" /></div>
+  <div class="sidebar1">
+    <ul class="nav">
+      <li>
+        <div align="center"><a href="index_cn.html">软件主页</a></div>
+      </li>
+      <li>
+        <div align="center"><a href="screenshots_cn.html">屏幕截图</a></div>
+      </li>
+      <li>
+        <div align="center"><a href="download_cn.html">下载试用</a></div>
+      </li>
+      <li>
+        <div align="center"><a href="documents_cn.html">文档教程</a></div>
+      </li>
+      <li>
+        <div align="center"><a href="register_cn.html">注册问答</a></div>
+      </li>
+    </ul>
+    <p><img src="images/SuperUdf_small.png" width="165" height="41" /></p>
+  <!-- end .sidebar1 --></div>
+  <div class="content">
+    <h1 class="STYLE1">如果您在中国国内无法访问bitbucket网站，请访问临时主页镜像（<a href="https://vcUdfStudio.github.io">https://vcUdfStudio.github.io）</a>。</h1>
+    <h1>这是什么软件？</h1>
+    <h4>语言 <a href="index_cn.html"><img src="images/China-flag-small.jpg" title="中文" width="48" height="34" /></a> <a href="index.html"><img src="images/English-flag-small.jpg" title="英文" width="48" height="34" /></a></h4>
+    <p> VC++ UDF Studio 是利用Visual Studio集成环境，C++编译器和调试器的技术优势，能在Visual Studio中一体化编辑、编译、加载、卸载和调试FLUENT UDF源码。它通过嵌入菜单或工具栏的形式控制FLUENT和Visual Studio， 协调两者宛如一个软件一样工作。此外， 本工具还可以拓展辨认C++语言和Win32 API/MFC函数，使UDF功能更加强大。例如，您可借助本工具调用第三方C/C++库，Fortran静态库以实现对Fortran语言的支持，也可以调用Windows socket以实现Fluent和matlab的耦合（<a href="https://www.cnblogs.com/liusuanyatong/p/12081218.html">博客实例</a>）。</p>
+    <p>从现在起，调试UDF将像调试常规C/C++程序一样容易，可以<strong>单步跟踪程序，直接观察鼠标停留处中间变量的值</strong>。还不快来试试？ </p>
+    <p><a href="screenshots_cn.html">屏幕截图</a></p>
+    <p><a href="download_cn.html">下载试用</a></p>
+    <h1>支持的平台<span class="header"><a href="#"></a></span></h1>
+    <p><strong>Windows: </strong>WinXP ~ Win11 (32bit &amp; 64bit)专业或企业版</p>
+    <p><strong>Visual Studio:</strong> VS2010 ~ VS2019社区，专业或旗舰版（中文或英文版）</p>
+    <p><strong>Fluent:</strong> 6.3 ~ 2024R2</p>
+    <p><strong>Intel Visual Fortran</strong>: 2011 ~ 2018 (12.0~18.0)</p>
+    <p><strong>Matlab</strong>: 2014a~2021b</p>
+    <h1>特征<span class="header"><a href="#"></a></span></h1>
+    <table width="96%" border="1" align="center" cellpadding="0" cellspacing="0">
+      <tr>
+        <td width="24%" rowspan="2"><p align="center">功能</p></td>
+        <td colspan="2"><p align="center">学术版</p></td>
+        <td colspan="2"><p align="center">企业版</p></td>
+      </tr>
+      <tr>
+        <td width="20%"><div align="center">试用版</div></td>
+        <td><p align="center">注册版</p></td>
+        <td><p align="center">试用版</p></td>
+        <td><p align="center">注册版</p></td>
+      </tr>
+      <tr>
+        <td width="24%" height="27"><p align="center">编译调试（串行，单精度） </p></td>
+        <td width="20%"><div align="center"><img src="images/right.png" alt="" width="27" height="27" />最多1个宏<br />
+        Fluent2022R2或更高版本无串行试用</div></td>
+        <td width="17%"><p align="center"><img src="images/right.png" alt="" width="27" height="27" />宏数不限</p></td>
+        <td width="20%"><div align="center"><img src="images/right.png" alt="" width="27" height="27" />最多1个宏<br />
+        Fluent2022R2或更高版本无串行试用</div></td>
+        <td width="19%"><p align="center"><img src="images/right.png" alt="" width="27" height="27" />宏数不限</p></td>
+      </tr>
+      <tr>
+        <td height="27"><p align="center">编译调试（串行，双精度） </p></td>
+        <td><div align="center"><img src="images/error.png" alt="" width="27" height="27" /></div></td>
+        <td><p align="center"><img src="images/right.png" alt="" width="27" height="27" /></p></td>
+        <td><div align="center"><img src="images/error.png" alt="" width="27" height="27" /></div></td>
+        <td><p align="center"><img src="images/right.png" alt="" width="27" height="27" /></p></td>
+      </tr>
+      <tr>
+        <td height="27"><div align="center">编译调试（并行，单/双精度）</div></td>
+        <td><div align="center"><img src="images/error.png" alt="" width="27" height="27" /><br />
+        Fluent2022R2或更高版本提供单核并行试用</div></td>
+        <td><p align="center"><img src="images/right.png" alt="" width="27" height="27" /></p></td>
+        <td><div align="center"><img src="images/error.png" alt="" width="27" height="27" /><br />
+        Fluent2022R2或更高版本提供单核并行试用</div></td>
+        <td><p align="center"><img src="images/right.png" alt="" width="27" height="27" /></p></td>
+      </tr>
+      <tr>
+        <td height="27"><div align="center">调用C++/Win32    API/MFC函数 </div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" /></div></td>
+      </tr>
+      <tr>
+        <td height="27"><div align="center">UDF中根据区域名字获取id号 </div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" /></div></td>
+      </tr>
+      <tr>
+        <td height="27"><div align="center">UDF语句中断迭代</div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />仅限串行单精度</div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />仅限串行单精度</div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" /></div></td>
+      </tr>
+      <tr>
+        <td height="27"><div align="center">调用第三方LIB库</div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" /><br />
+        </div></td>
+      </tr>
+      <tr>
+        <td height="27"><div align="center">设置第三方函数库目录 </div></td>
+        <td><div align="center"><img src="images/error.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/error.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />最多1个目录</div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />目录数不限</div></td>
+      </tr>
+      <tr>
+        <td height="27"><div align="center">Fluent中加入用户菜单 </div></td>
+        <td><div align="center"><img src="images/error.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/error.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />最多2个子菜单</div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />子菜单数目不限</div></td>
+      </tr>
+      <tr>
+        <td height="27"><div align="center">UDF中驱动fluent迭代 </div></td>
+        <td><div align="center"><img src="images/error.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/error.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />最多1次稳态迭代</div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />不限</div></td>
+      </tr>
+      <tr>
+        <td height="27"><div align="center">UDF中调用Scheme/TUI命令 </div></td>
+        <td><div align="center"><img src="images/error.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/error.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/error.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" /></div></td>
+      </tr>
+      <tr>
+        <td height="29"><div align="center">调用CoolProp函数</div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />最多1个函数</div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />不限</div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />最多1个函数</div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />不限</div></td>
+      </tr>
+      <tr>
+        <td height="29"><div align="center">调用Fortran子过程</div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />最多1个子过程</div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />不限子过程数目</div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />最多1个子过程</div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />不限子过程数目</div></td>
+      </tr>
+      <tr>
+        <td height="29"><div align="center">调用Matlab子函数</div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />最多1个子函数，输入参数不允许矩阵<br />
+        不允许动态链接模式</div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />不限</div></td>
+        <td><div align="center">
+            <div align="center"><img src="images/right.png" alt="" width="27" height="27" />最多1个子函数，输入参数不允许矩阵，<br />
+            不允许动态链接模式</div>
+        </div></td>
+        <td><div align="center"><img src="images/right.png" alt="" width="27" height="27" />不限</div></td>
+      </tr>
+      <tr>
+        <td height="29"><div align="center">与Matlab耦合迭代计算 </div></td>
+        <td><div align="center"><img src="images/error.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center"><img src="images/error.png" alt="" width="27" height="27" /></div></td>
+        <td><div align="center">开发中</div></td>
+        <td><div align="center">开发中</div></td>
+      </tr>
+    </table>
+    <p></p>
+    <h1>发展里程碑<span class="header"><a href="#"></a></span>：</h1>
+    <p>2024年8月：增加“Hook助手”功能</p>
+    <p>2023年12月:开始支持动态链接Matlab函数</p>
+    <p>2022年10月:开始支持Visual Studio 2015~2019</p>
+    <p>2022年7月：由于国内无法登录任何bitbucket网站，临时开启主页镜像（<a href="https://vcUdfStudio.bitbucket.io">https://vcUdfStudio.github.io）</a>。其它稳定官网正在建设中</p>
+    <p>2021年2月: 版本分开为学术版和企业版，企业版具有更多增强功能</p>
+    <p>2020年5月: 创建学术版VIP腾讯QQ群（资深高级工程师答疑服务，仅限学术版注册用户可加）</p>
+    <p>2018年11月: 创建腾讯QQ群（群号：817525240）</p>
+    <p>2018年6月: 创建VC++ Udf Studio主页（<a href="https://vcUdfStudio.bitbucket.io">https://vcUdfStudio.bitbucket.io</a>）</p>
+    <h1>历史<span class="header"><a href="#"></a></span></h1>
+    <p>2024年8月:  2024R2</p>
+    <blockquote>
+      <ul>
+        <li>支持Fluent6.3 ~ Fluent 2024R2。</li>
+        <li>增加“Hook助手”功能，提示用户如何Hook他们的DEFINE_XXX宏。</li>
+        <li>发现如果整个DEFINE_XXX宏的实现体写在同一行，则该宏将无法被识别的bug，现已修正。</li>
+        <li>如果Workbench或Fluent启动失败时，增加“尝试以管理员权限启动”的提示。</li>
+        <li>单独安装VS2019并静态调用Matlab时，出现“Selected C compiler is incompatible with C99 (ISO) language standard”的错误警告，插件可以做出解决方法提示。</li>
+      </ul>
+    </blockquote>
+    <p>2024年2月:  2024R1</p>
+    <blockquote>
+      <ul>
+        <li>支持Fluent6.3 ~ Fluent 2024R1</li>
+        <li>动态链接Matlab模式下，首次打开case转码编译时，发生“移动MatlabLibrary.dll文件到libudf目录中时发生错误”的提示，现已修正</li>
+        <li>修正Error List窗口中出现智能感知的错误提示。</li>
+      </ul>
+    </blockquote>
+    <p>2023年12月:  2023R2 SP3</p>
+    <blockquote>
+      <ul>
+        <li>修正并行版本时Fluent内嵌VC++UdfStudio菜单消失的bug</li>
+      </ul>
+    </blockquote>
+    <p>2023年12月:  2023R2 SP2</p>
+    <blockquote>
+      <ul>
+        <li>修正Intellisense报告找不到udf.h等头文件，且无法实现“转到定义”功能的bug</li>
+        <li>动态链接模式调用Matlab函数时，去除转码生成的MatlabLibrary.dll对VcRuntime.dll或MSVCR.dll的依赖</li>
+        <li>动态链接模式调用Matlab函数时，修正了一旦UDF中执行MatlabLibraryInitialize初始化函数后，卸载UDF库后再加载就会报告“Error code: 126”的错误的bug</li>
+      </ul>
+    </blockquote>
+    <p>2023年12月:  2023R2 SP1</p>
+    <blockquote>
+      <ul>
+        <li>增加“动态链接”模式调用Matlab函数</li>
+        <li>修正Visual Studio中“将.m文件转为C/C++“按钮永远是enabled状态的bug</li>
+        <li>遇到&quot;静态链接&quot;模式不支持转换的函数时，提示用户改为动态链接模式</li>
+      </ul>
+    </blockquote>
+    <p>2023年10月:  2023R2</p>
+    <blockquote>
+      <ul>
+        <li>支持Fluent6.3 ~ Fluent 2023R2。</li>
+        <li>修正并行核数超过50时，产生“您的Fluent case目录太长了”警告的bug。</li>
+        <li>CoolProp库由6.4.1升级为6.4.3。</li>
+      </ul>
+    </blockquote>
+    <p>2023年4月:  2023R1 SP1</p>
+    <blockquote>
+      <ul>
+        <li>修正学术版在VS2012~2019的工具栏中图标不正确的bug。</li>
+      </ul>
+    </blockquote>
+    <p>2023年3月:  2023R1</p>
+    <blockquote>
+      <ul>
+        <li>支持到Fluent6.3 ~ Fluent 2023R1。</li>
+        <li>如果用户安装了python组件，启动调试时出现“附件调试器失败：无法打开进程以进行调试”的bug。</li>
+        <li>当存在其他不属于项目的文件在VS编辑器中处于打开状态时，编译会被强制取消的bug。</li>
+        <li>提高搜索已安装Visual Studio2017~2019的精确度。</li>
+      </ul>
+    </blockquote>
+    <p>2022年11月:  2022R2 SP1</p>
+    <blockquote>
+      <ul>
+        <li>自动检测是否已经安装MFC组件，如果未发现，则提示用户安装，防止后续在VS中无法建立UDF源码文件。</li>
+        <li>Matlab转为C/C++代码时转换的文件改为.c后缀，防止Matlab所需C++编译器未安装时出现类似&quot;The specified code generation target is configured to generate C++, but the C-only compiler, LCC, is the default compiler... &quot;的错误报告。</li>
+        <li>安装了多个版本Matlab时可能导致C/C++转换失败，给出提示警告。<br />
+        </li>
+      </ul>
+    </blockquote>
+    <p>2022年10月:  2022R2</p>
+    <blockquote>
+      <ul>
+        <li>支持到Fluent6.3 ~ Fluent 2022R2</li>
+        <li>不是解决方案管理器激活的状态下，重新开VS，就不能自动显示udf_source.cpp文件内容</li>
+        <li>有些高版本matlab或自定义安装目录时认不出的bug</li>
+        <li>增加主页国内可上镜像https://vcudfstudio.github.io，软件中新版本检查的服务器也相应更改</li>
+        <li>Matlab转码设置矩阵的尺寸，即使关闭转码对话框仍然可以记忆矩阵尺寸</li>
+        <li>Matlab转码时动态数组采用标准C语言方法（即数组名加数组尺寸双参数），避免使用emxArray或coder::array之类Matlab自定义类型，造成用户使用困难</li>
+        <li>启动Workbench前真串行提示对话框点Cancel仍然启动Workbench的bug</li>
+      </ul>
+    </blockquote>
+    <p>2022年7月:  2022R1 SP5</p>
+    <blockquote>
+      <ul>
+        <li>非FLUENT启动VS情况下书写非C++语言的项目时，解决方案管理器中点击文件可能导致VS闪退的问题</li>
+        <li>高版本Fluent串行(&gt;=2020R1)存case的时报告“Hdfio library can be only loaded in parallel”或者“%prf-set-var: invalid fixnum”问题</li>
+      </ul>
+    </blockquote>
+    <p>2022年5月:  2022R1 SP4</p>
+    <blockquote>
+      <ul>
+        <li>内嵌调用CoolProp物性库的可选功能</li>
+        <li>增加自动检查更新的功能，如果发现新版本则提醒用户（用户可以选择不再提醒）</li>
+        <li>支持由workbench启动</li>
+        <li>并行调试中可以指定需要debug的host/node进程，其它进程即使下了断点也不会中断</li>
+        <li>增加源代码语法识别能力，例如#include头文件如果漏了后半个引号时候，以前会无法识别，直接报告“UDF源码至少需要添加一个DEFINE_XXX宏”，现在已经修正</li>
+        <li>如果勾选了调用Matlab支持，在m文件没转为C++之前如果试图编译，则增加错误提示</li>
+        <li>如检测到未安装Visual Assistant，则给出提示，建议用户安装（用户可以选择不再提示）</li>
+        <li>将SuperUdfExtension.lib库引用内置在工程项目中，无需源码中再加#pragma comment(lib, &quot;SuperUdfExtension.lib&quot;)</li>
+      </ul>
+    </blockquote>
+    <p>2022年4月:  2022R1 SP3</p>
+    <blockquote>
+      <ul>
+        <li>自带示例源码里遗漏了 //#pragma comment(lib, &quot;SuperUdfExtension.lib&quot;) 的问题</li>
+        <li>SuperUdf扩展库里增加中断迭代的函数SuperUdf_Interrupt</li>
+        <li>没有任何DEFINE宏时编译会报告无法打开输入文件“preprocessing.lib”的bug，现在该情况下增加警告停止编译</li>
+        <li>目录含有  '=,&amp;;符号的时候，Visual Studio工具栏按钮始终变灰无法使用或者编译时报告无法打开输入文件“preprocessing.lib”的bug</li>
+        <li>如果勾选matlab，则自动检测matlab coder是否已经安装，没安装的话给出警告</li>
+        <li>写过UDF源码的Case目录现在能够自动保存作为下次打开fluent选择case时的起始目录</li>
+      </ul>
+    </blockquote>
+    <p>2022年4月:  2022R1 SP2</p>
+    <blockquote>
+      <ul>
+        <li>无法识别Get_Report_Definition_Values函数的bug</li>
+        <li>DEFINE_XXX宏的名字与C++中std命名空间函数同名的时候出现无法打开输入文件“preprocessing.lib”的错误，例如为add_const， advance，equal，begin、end等名字</li>
+        <li>企业试用版中驱动fluent迭代时即使迭代一次仍被禁止的bug</li>
+      </ul>
+    </blockquote>
+    <p>2022年3月:  2022R1 SP1</p>
+    <blockquote>
+      <ul>
+        <li>修正某些情况下udf_source.cpp源码文件过大时导致Visual Studio奔溃的bug</li>
+      </ul>
+    </blockquote>
+    <p>2022年1月:  2022R1</p>
+    <blockquote>
+      <ul>
+        <li>支持到Fluent6.3 ~ Fluent 2022R1</li>
+        <li>修正卸载以后Visual Studio中仍然无法删除Matlab相关命令的bug</li>
+        <li>修正试用版中“设置矩阵”对话框的提示信息错误</li>
+      </ul>
+    </blockquote>
+    <p>2021年12月:  2021R2</p>
+    <blockquote>
+      <ul>
+        <li>支持到Fluent6.3 ~ Fluent 2021R2</li>
+        <li>增加“调用Intel Fortran子过程”和“调用Matlab函数”功能（可选采购）</li>
+      </ul>
+    </blockquote>
+    <p>2021年11月:  2021R1 SP4</p>
+    <blockquote>
+      <ul>
+        <li>注册版允许单核并行，方便并行调试</li>
+      </ul>
+    </blockquote>
+    <p>2021年8月:  2021R1 SP3</p>
+    <blockquote>
+      <ul>
+        <li>启动fluent2021R1串行版本时卡死的bug</li>
+        <li>VS编辑器关闭源码udf_source.cpp后再编译会无法编译的bug</li>
+        <li>debug模式下允许执行“打开源码所在目录”以及“查看教程”按钮命令</li>
+      </ul>
+    </blockquote>
+    <p>2021年5月:  2021R1 SP2</p>
+    <blockquote>
+      <ul>
+        <li>修正对于Fluent18.0-19.4版本用到DEFINE_TRANSIENT_PROFILE宏时产生的函数名字无法解析LNK2019：unresolved external symbol错误的bug</li>
+      </ul>
+    </blockquote>
+    <p>2021年3月:  2021R1 SP1</p>
+    <blockquote>
+      <ul>
+        <li>修正Visual Studio报告“OnBuildBegin 冲突”和“无法打开preprocessing.lib文件”的bug</li>
+        <li>修正WinXP下“浏览文件夹”按钮无法正确工作的bug</li>
+        <li>允许试用版中采用UDF编程方式驱动Fluent迭代一次（仅企业版）</li>
+        <li>修正第三方头文件和库文件目录设置对话框里中文目录名无法保存的bug（仅企业版）</li>
+      </ul>
+    </blockquote>
+    <p>2021年2月:  2021R1</p>
+    <blockquote>
+      <ul>
+        <li>支持到Fluent6.3 ~ Fluent 2021R1</li>
+        <li>加入双精度勾选框，代替2ddp，3ddp</li>
+        <li>增加SuperUdfExtension拓展函数库（根据zone 名字获取对应ID，UDF中驱动fluent迭代，UDF中驱动fluent执行TUI/scheme命令，Fluent中添加用户菜单等，其中某些功能仅企业版提供）</li>
+        <li>添加第三方库头文件和库文件目录设置（仅企业版）</li>
+        <li>修正Intellisense报告无法打开源文件“ud_io1.h”的bug</li>
+        <li>32 位windows下卸载本软件后注册信息残留的bug</li>
+        <li>编译前检测其它进程是否占用当前UDF库，当被占用时可强制杀死占用UDF库的进程。</li>
+        <li>并行编译前旧版本只检测host库是否加载的bug，现在对host和node库均进行检测。如果已经加载则报错，停止编译。</li>
+      </ul>
+    </blockquote>
+    <p>2020年8月:  2020R2</p>
+    <blockquote>
+      <ul>
+        <li>支持到Fluent6.3 ~ Fluent 2020R2</li>
+        <li>对于Fluent17.0或更高版本，如果用户在Fluent中手动卸载VC++UdfStudio菜单，旧版本无法释放插件占用内存的bug，本版本予以修正</li>
+        <li>修正用户信息文件&quot;user.ini&quot;中HardWare ID字段可能为空白的bug</li>
+        <li>不再显示由于加入&quot;sg.h&quot; 或 &quot;geom_info.h&quot;头文件后产生的C4190警告（类似 'XXX' has C-linkage specified, but returns UDT 'XXX' which is incompatible with C）</li>
+      </ul>
+    </blockquote>
+    <p>2020年7月:  2020R1 SP1</p>
+    <blockquote>
+      <ul>
+        <li>VS中的菜单添加不同按钮组的分割符</li>
+        <li>非Unicode程序设置中如果选择非中文语言导致的乱码问题</li>
+        <li>卸载本程序后VS报告“无法找到插件”的bug （即清理干净卸载后的残留）</li>
+        <li>首次启动时根据Windows语言自动选择界面语言</li>
+        <li>有时候硬件信息无法对应到Windows系统盘的bug</li>
+        <li>源码中存在DEFINE_RW_FILE宏的情况下，有时候无法调用Fluent内置文件操作函数（例如fluent_fopen, fluent_fprintf等）的bug</li>
+        <li>示例源代码载入fluent时产生的乱码问题</li>
+      </ul>
+    </blockquote>
+    <p>2020年2月:  2020R1中英文双语版</p>
+    <blockquote>
+      <ul>
+        <li>支持英文和中文界面语言</li>
+        <li>美化对话框字体</li>
+      </ul>
+    </blockquote>
+    <p>2020年2月:  2020R1版本</p>
+    <blockquote>
+      <ul>
+        <li>支持到Fluent6.3 ~ Fluent 2020R1</li>
+        <li>存在udf_source.cpp源码文件时时直接打开，不再询问是否覆盖，不存在时则自动建立示例源码文件</li>
+        <li>修正win10下先退出Fluent的时候VS会卡死的bug（现在如果fluent关闭则直接关闭对应VS，不出现提示对话框）</li>
+        <li>VS打开情况下最大化Fluent窗口再读取另一个新case时，VS中弹出的确认保存源码对话框被fluent窗口遮挡，导致见不到弹出警告对话框，用户误以为卡死，现已经修正此bug，保存源码对话框会显示在最前端。</li>
+        <li>修正“win10下, VS中如果有模态对话框打开状态下（比如选项等），此时关闭fluent或读写新case或TUI命令卸载插件菜单，对应VS卡死”的bug</li>
+        <li> 修正使用UDF_EXPORT关键字引起fluent libudf库内函数时候无法找到函数指针的bug，例如真实气体模型Real Gas Model中使用到UDF_EXPORT，开启真实气体模型时报告couldn't get real_gas_fcns</li>
+        <li>Fluent18.0以及更高版本fluent中遗漏WIN64定义，因而可能产生的bug</li>
+        <li>修正udf.h中遗漏version.h头文件的bug，该bug会导致UDF源码中无法调用Inquire_Fluent_Build_Time，Inquire_Release等函数</li>
+        <li>修正启动器启动fluent时因没有license导致fluent闪退无任何提示的bug</li>
+        <li>修正“偶尔有时启动fluent嵌入菜单显示出不来”的bug</li>
+        <li>完善功能，导入第三方格式的网格或另存为*.cas，*.cas.gz，*.cas.h5都能自动识别新导入或存储的目录，与VS当前针对的cas目录不同时自动关闭VS</li>
+        <li>Fluent工作目录随时与打开/存储/导入的cas目录同步</li>
+        <li>修正“关闭串行版Fluent12.1~14.5时无法自动关闭对应的Visual Studio”的bug。</li>
+      </ul>
+    </blockquote>
+    <p>2019年11月:  2019R3版本</p>
+    <blockquote>
+      <ul>
+        
+        <li>支持到Fluent6.3 ~ Fluent 2019R3</li>
+        <li>修正Fluent 12.0~16.2中，如果启动Visual Studio之前某些编辑框如重力设置编辑框处于打开状态，UDF库无法加载或卸载的bug</li>
+        <li>修正并行版本中，如果Fluent case文件夹含“=”符号时node库无法编译成功的bug</li>
+        <li>启动器下拉框中的19.3，19.4，19.5版本号分别更改为等价的2019R1, 2019R2, 2019R3</li>
+        <li>修改导入非Fluent网格格式后启动Visual Studio仍出现”请先读取case“的提示</li>
+        <li>如果当前Fluent case另存到其它目录时，UDF源码文件夹”source“和库目录”libudf“位置会自动相应更新，但这只针对Fluent版本19.0以后版本。对于19.0以前的版本尚无法自动更新，属于已知bug（因此，对于19.0以前的Fluent版本，一旦读取一个Fluent case请不要再另存到其它位置）。</li>
+      </ul>
+    </blockquote>
+    <p>2019年9月:  2019R2 Service Pack 1 版本</p>
+    <blockquote>
+      <ul>
+        <li>修正调试时Intellisense找不到ud_io1.h的错误</li>
+        <li>Debug模式下关闭Fluent或卸载VC++ Udf Studio菜单时，无法自动关闭对应Visual Studio实例的bug（旧版本中可能卡死或非法操作）</li>
+        <li>源码中无须再将#include &quot;udf.h&quot;放在extern &quot;C&quot;中，同时无须在开头添加#include &quot;stdafx.h&quot;，UDF代码完全和常规udf代码相同</li>
+        <li>修正VS2012, 2013下有的用户无法加载VC++ Udf Studio菜单的bug</li>
+        <li>修正并行版本中调整核心数目时版本自动跳回到2d的bug</li>
+        <li>修正case放在磁盘根目录时产生错误警告的bug</li>
+        <li>增强自动查找VS和Fluent安装目录的能力</li>
+        <li>使工作目录与打开case的目录随时同步，方便用户打开或保存文件</li>
+        <li>如果用户选择覆盖源代码，则添加备份文件，防止用户覆盖后反悔而需要恢复</li>
+        <li>debug模式下pdb文件丢失或Release模式中若用户执行调试命令则显示警告，禁止调试</li>
+        <li>VS2013中去掉编译时&quot;MBCS support in MFC is deprecated&quot;和&quot;function or variable may be unsafe&quot;的警告</li>
+        <li>将某些VS自带的不应使用的菜单项和按钮变灰，尽可能防止误操作。</li>
+      </ul>
+    </blockquote>
+    <p>2019年6月:  2019R2版本</p>
+    <blockquote>
+      <ul>
+        <li>支持到Fluent6.3 ~ Fluent 2019R2</li>
+        <li>移除FLUENT启动时以红字显示&quot;Error: sopenoutputfile: unable to open file for output&quot; 的错误。</li>
+      </ul>
+    </blockquote>
+    <p>2019年5月:  19.2 版本</p>
+    <ul>
+      <ul>
+        <ul>
+          <li>支持到Fluent6.3 ~ Fluent 19.2</li>
+          <li>用户注册信息由剪贴板改为写入文件，防止某些邮件系统中剪贴板粘贴到邮件时可能自动插入空格而导致返回的注册码错误。</li>
+        </ul>
+      </ul>
+    </ul>
+    <p>2018年9月:  18.2 Service Pack 1 版本</p>
+    <ul>
+      <ul>
+         <ul>
+           <li> 修正64位Win10下启动时出现“Some Error occurs. Restart may work!”错误警告</li>
+           <li>不再依赖于环境变量“FLUENT_INC”，安装多版本Fluent情况下，用户可以直接在启动器中自由指定要启动的版本，且会自动记录已有版本信息，供下次使用。</li>
+         </ul>
+      </ul>
+    </ul>
+    <p>2018年6月:  18.2版本</p>
+    <p>2018年3月: 1.0 SP2版本 (仅中国国内)</p>
+    <p>2018年2月: 1.0 SP1版本 (仅中国国内)</p>
+    <p>2017年11月: 1.0 beta版本 (仅中国国内)</p>
+  </div>
+  <div class="footer">
+    <p>SuperUDF软件，2024。 咨询、反馈意见或注册请联系 <a href="mailto:vcUdfStudio@sohu.com">vcUdfStudio@sohu.com</a> (中国邮箱) or <a href="mailto:vcUdfStudio@outlook.com">vcUdfStudio@outlook.com</a> (非中国邮箱)。技术支持QQ群：817525240。</p>
+    <p align="right"><img src="images/SuperUdf.png" width="393" height="90" /></p>
+  <!-- end .footer --></div>
+<!-- end .container --></div>
+</body>
+</html>
