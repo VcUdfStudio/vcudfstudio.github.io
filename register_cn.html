@@ -201,7 +201,7 @@ ul.nav a { zoom: 1; }
     <ol start="12">
       <li><strong>问</strong>：插件编写的udf库可以直接用于linux集群吗？ </li>
     </ol>
-    <p><strong>答</strong>：插件目前只有windows版本，但源码可以复制到linux，保存为.c文件，然后在linux里面重新编译，但是要符合纯C语言要求，变量声明放在所有可执行语句之前，不要有双斜杠注释。 </p>
+    <p><strong>答</strong>：插件目前只有windows版本，编译好的二进制libudf库不能直接用于Linux系统。但插件中的UDF源码可以复制到linux，保存为.c或.cpp文件，然后在linux里面重新编译即可得到Linux格式的二进制libudf库以便后续加载，注意不要有双斜杠注释或调用Windows API或MFC函数。 </p>
     <ol start="13">
       <li><strong>问</strong>：注册分等级吗？</li>
     </ol>
